@@ -14,3 +14,12 @@
 
 💬 If you’d like to connect or collaborate, feel free to reach out via email or LinkedIn. I’m always happy to chat!
 
+
+
+### 💼 ERP Project – Frontend Development (React)
+
+- Built and maintained scalable ERP modules using React, focusing on performance and usability
+- Developed reusable components and optimized state management for complex workflows
+- Integrated REST APIs to handle real-time data and business logic
+- Collaborated closely with backend, QA, and product teams to deliver stable features
+- Improved UI/UX based on user feedback and business requirements
