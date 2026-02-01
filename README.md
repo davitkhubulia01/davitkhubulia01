@@ -16,7 +16,7 @@
 
 
 
-### 💼 ERP Project – Frontend Development (React)
+### Frontend Development (React)
 
 - Built and maintained scalable ERP modules using React, focusing on performance and usability
 - Developed reusable components and optimized state management for complex workflows
